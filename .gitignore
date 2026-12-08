@@ -1,1 +1,14 @@
-data/*.csv
+# Dataset files
+*.csv
+*.xlsx
+
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/

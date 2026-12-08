@@ -13,7 +13,6 @@ model = load_model()
 st.title("Heart Disease Risk Predictor")
 st.caption("Learning project, not medical advice.")
 
-threshold = st.sidebar.slider("Decision threshold", 0.1, 0.9, 0.3, 0.05)
 st.sidebar.write("Lower threshold = catches more sick patients, but more false alarms.")
 
 col1, col2 = st.columns(2)
